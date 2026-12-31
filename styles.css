@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --bg-black: #090909;
   --bg-dark: #101010;
   --bg-card: #151515;
@@ -144,11 +144,15 @@ header {
 .hero-card li a:hover { color: var(--gold-bright); }
 
 .page-hero {
-  position: relative; padding: 52px 0 46px; border-bottom: 1px solid var(--gold-border); overflow: hidden;
-  background: radial-gradient(circle at 18% 20%, rgba(212, 175, 55, 0.14), transparent 45%), linear-gradient(135deg, #070707 0%, #14120c 60%, #070707 100%);
+  position: relative; padding: 56px 0 50px; border-bottom: 1px solid var(--gold-border); overflow: hidden;
+  background-color: #070707;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(212, 175, 55, 0.14), transparent 45%),
+    linear-gradient(135deg, #070707 0%, #14120c 60%, #070707 100%);
 }
-.page-hero h1 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); color: var(--gold-bright); margin-bottom: 8px; font-weight: 800; }
-.page-hero p { color: #d6d0c2; max-width: 720px; font-size: 1rem; }
+.page-hero .hero-bg-img { opacity: 0.55; }
+.page-hero h1 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); color: var(--gold-bright); margin-bottom: 8px; font-weight: 800; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65); }
+.page-hero p { color: #e4ded0; max-width: 720px; font-size: 1rem; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.7); }
 
 section { padding: 68px 0; }
 .section-alt { background: var(--bg-dark); border-top: 1px solid rgba(212, 175, 55, 0.12); border-bottom: 1px solid rgba(212, 175, 55, 0.12); }
@@ -250,7 +254,7 @@ section { padding: 68px 0; }
 .option-card .option-title { font-weight: 800; color: var(--text-main); font-size: 0.96rem; line-height: 1.4; }
 .option-card .radio-dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--gold-border-strong); flex-shrink: 0; display: grid; place-items: center; }
 .option-card .radio-dot::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold-bright); transform: scale(0); transition: 0.18s ease; }
-.option-card .option-price { font-size: 1.12rem; font-weight: 800; color: var(--gold-bright); margin-top: 4px; }
+.option-card .option-price { font-size: 1.05rem; font-weight: 800; color: #8ee5ad; margin-top: 4px; }
 .option-card .option-meta { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
 .option-card.selected { border-color: var(--gold-bright); background: linear-gradient(135deg, rgba(212, 175, 55, 0.14), rgba(20, 18, 12, 0.95)); box-shadow: 0 0 0 1px rgba(242, 215, 140, 0.35), 0 8px 20px rgba(0, 0, 0, 0.35); }
 .option-card.selected .option-title { color: var(--gold-bright); }
@@ -277,11 +281,6 @@ section { padding: 68px 0; }
 .appointment-box { display: none; background: rgba(212, 175, 55, 0.06); border: 1px dashed var(--gold-border-strong); border-radius: 12px; padding: 16px; margin-bottom: 18px; }
 .appointment-box.visible { display: block; }
 .appointment-box .form-row .form-group { margin-bottom: 0; }
-
-.payment-box { background: linear-gradient(145deg, rgba(212, 175, 55, 0.09), rgba(10, 10, 10, 0.96)); border: 1px solid var(--gold-border-strong); border-radius: 14px; padding: 18px; margin: 6px 0 18px; }
-.payment-banner { display: flex; align-items: center; gap: 10px; background: #0c0c0c; border: 1px solid var(--gold-border); border-radius: 10px; padding: 10px 14px; color: var(--gold-bright); font-size: 0.9rem; font-weight: 700; margin-bottom: 14px; }
-.payment-box .form-group:last-of-type { margin-bottom: 8px; }
-.field-note { font-size: 0.83rem; color: #dfd3b1; line-height: 1.6; background: rgba(156, 117, 32, 0.14); border-right: 3px solid var(--gold); padding: 8px 12px; border-radius: 8px; margin-top: 8px; }
 
 .wa-notice { background: rgba(24, 150, 71, 0.12); border: 1px solid rgba(30, 169, 82, 0.45); border-radius: 10px; padding: 11px 14px; font-size: 0.86rem; color: #d7f2e0; margin-bottom: 16px; line-height: 1.65; }
 .wa-notice strong { color: #8ee5ad; }
